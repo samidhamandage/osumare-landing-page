@@ -12,7 +12,7 @@ export function Logo({ variant = "light" }: LogoProps) {
 
   return (
     <Link
-      href="#"
+      href="/"
       className="inline-flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0078FF] focus-visible:ring-offset-2"
       aria-label="Osumare Marketing Solutions home"
     >
@@ -49,8 +49,8 @@ export function Logo({ variant = "light" }: LogoProps) {
           Osumare
         </span>
         <span
-          className={`text-[10px] font-semibold uppercase tracking-[0.14em] ${
-            isDark ? "text-slate-400" : "text-slate-500"
+          className={`text-[11px] font-semibold uppercase leading-tight tracking-[0.12em] ${
+            isDark ? "text-slate-300" : "text-slate-600"
           }`}
         >
           Marketing Solutions

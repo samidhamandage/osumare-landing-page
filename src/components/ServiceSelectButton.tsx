@@ -23,7 +23,7 @@ export function ServiceSelectButton({ serviceTitle }: ServiceSelectButtonProps) 
     <button
       type="button"
       onClick={handleSelect}
-      className="mt-6 inline-flex min-h-[40px] items-center gap-1.5 text-sm font-semibold text-[#0078FF] transition-colors hover:text-[#0062D6] focus-visible:rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0078FF]"
+      className="mt-5 inline-flex min-h-[44px] items-center gap-1.5 py-2 text-sm font-semibold text-[#0078FF] transition-colors hover:text-[#0062D6] focus-visible:rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0078FF]"
     >
       Request this service
       <ArrowRight

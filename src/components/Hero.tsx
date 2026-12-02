@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { ArrowRight, Sparkles, TrendingUp } from "lucide-react";
 import { HERO_METRICS } from "@/lib/data";
-import { Reveal } from "./Reveal";
 
 export function Hero() {
   return (
@@ -17,7 +16,7 @@ export function Hero() {
       />
 
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
-        <Reveal className="lg:col-span-6">
+        <div className="lg:col-span-6">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#0078FF]/20 bg-[#EAF4FF] px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#0062D6] sm:text-sm">
             <Sparkles className="h-3.5 w-3.5 text-[#FF5A36]" aria-hidden="true" />
             Performance-Driven Digital Marketing Agency
@@ -62,9 +61,9 @@ export function Hero() {
               </div>
             ))}
           </dl>
-        </Reveal>
+        </div>
 
-        <Reveal delay={0.1} className="lg:col-span-6">
+        <div className="lg:col-span-6">
           <div className="rounded-3xl border border-slate-200/90 bg-white p-3 shadow-[0_24px_60px_-15px_rgba(15,23,42,0.12)] sm:p-4">
             <div className="overflow-hidden rounded-2xl bg-[#F8FAFC]">
               <Image
@@ -92,12 +91,12 @@ export function Hero() {
                   </p>
                 </div>
               </div>
-              <span className="inline-flex items-center rounded-full bg-[#FF5A36]/10 px-3 py-1 text-xs font-semibold text-[#D93D1B]">
+              <span className="inline-flex items-center rounded-full bg-[#FF5A36]/10 px-3 py-1 text-xs font-semibold text-[#B83014]">
                 +142% YoY Organic &amp; Paid
               </span>
             </div>
           </div>
-        </Reveal>
+        </div>
       </div>
     </section>
   );

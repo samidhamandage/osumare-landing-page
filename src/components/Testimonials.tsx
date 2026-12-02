@@ -54,7 +54,7 @@ export function Testimonials() {
                   type="button"
                   aria-pressed={isActive}
                   onClick={() => setSelectedCategory(category)}
-                  className={`min-h-[40px] rounded-full px-4 py-2 text-xs font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0078FF] sm:text-sm ${
+                  className={`min-h-[44px] rounded-full px-4 py-2 text-xs font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0078FF] sm:text-sm ${
                     isActive
                       ? "bg-[#0078FF] text-white shadow-sm"
                       : "border border-slate-200 bg-[#F8FAFC] text-slate-700 hover:border-slate-300 hover:bg-slate-100"
@@ -80,7 +80,7 @@ export function Testimonials() {
               className="flex h-full flex-col justify-between rounded-3xl border border-slate-200 bg-[#F8FAFC] p-7 transition-all hover:border-[#0078FF]/35 hover:bg-white hover:shadow-md"
             >
               <div>
-                <div className="flex items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center justify-between gap-3">
                   <div
                     className="flex items-center gap-1 text-[#FF5A36]"
                     aria-label="5 out of 5 stars"

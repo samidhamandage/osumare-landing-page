@@ -52,7 +52,7 @@ export function WhyChooseUs() {
                   key={item.title}
                   className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-colors hover:border-[#0078FF]/50 hover:bg-white/[0.07]"
                 >
-                  <div className="flex items-center justify-between gap-3">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
                     <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#0078FF]/20 text-[#60A5FA]">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>
@@ -74,7 +74,7 @@ export function WhyChooseUs() {
 
         <Reveal delay={0.1} className="lg:col-span-5">
           <div className="rounded-3xl border border-white/15 bg-[#0F233D] p-6 shadow-2xl sm:p-8">
-            <div className="flex items-center justify-between border-b border-white/10 pb-5">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                   Client Performance Snapshot

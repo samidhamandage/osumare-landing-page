@@ -41,6 +41,8 @@ export function ContactUs() {
   const [errors, setErrors] = useState<FormErrors>({});
   const [submittedData, setSubmittedData] = useState<FormState | null>(null);
   const nameInputRef = useRef<HTMLInputElement>(null);
+  const emailInputRef = useRef<HTMLInputElement>(null);
+  const messageInputRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     const handleServiceSelected = (event: Event) => {
@@ -48,9 +50,9 @@ export function ContactUs() {
       if (customEvent.detail) {
         setSubmittedData(null);
         setForm((prev) => ({ ...prev, service: customEvent.detail }));
-        setTimeout(() => {
+        requestAnimationFrame(() => {
           nameInputRef.current?.focus({ preventScroll: true });
-        }, 350);
+        });
       }
     };
 
@@ -81,6 +83,13 @@ export function ContactUs() {
     const validationErrors = validate(form);
     if (Object.keys(validationErrors).length > 0) {
       setErrors(validationErrors);
+      if (validationErrors.name) {
+        nameInputRef.current?.focus();
+      } else if (validationErrors.email) {
+        emailInputRef.current?.focus();
+      } else if (validationErrors.message) {
+        messageInputRef.current?.focus();
+      }
       return;
     }
     setErrors({});
@@ -242,6 +251,7 @@ export function ContactUs() {
                     {errors.name && (
                       <p
                         id="contact-name-error"
+                        role="alert"
                         className="mt-1.5 text-xs font-medium text-red-600"
                       >
                         {errors.name}
@@ -257,6 +267,7 @@ export function ContactUs() {
                       Work Email <span className="text-[#FF5A36]">*</span>
                     </label>
                     <input
+                      ref={emailInputRef}
                       id="contact-email"
                       name="email"
                       type="email"
@@ -274,6 +285,7 @@ export function ContactUs() {
                     {errors.email && (
                       <p
                         id="contact-email-error"
+                        role="alert"
                         className="mt-1.5 text-xs font-medium text-red-600"
                       >
                         {errors.email}
@@ -333,6 +345,7 @@ export function ContactUs() {
                     Project Goals <span className="text-[#FF5A36]">*</span>
                   </label>
                   <textarea
+                    ref={messageInputRef}
                     id="contact-message"
                     name="message"
                     rows={4}
@@ -349,6 +362,7 @@ export function ContactUs() {
                   {errors.message && (
                     <p
                       id="contact-message-error"
+                      role="alert"
                       className="mt-1.5 text-xs font-medium text-red-600"
                     >
                       {errors.message}

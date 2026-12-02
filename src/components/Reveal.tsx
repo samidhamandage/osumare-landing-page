@@ -10,7 +10,8 @@ interface RevealProps {
 }
 
 /**
- * Subtle viewport reveal wrapper that respects reduced-motion preferences.
+ * Subtle viewport reveal wrapper for below-the-fold sections.
+ * Respects reduced-motion preferences and avoids delaying above-the-fold Hero paint.
  */
 export function Reveal({ children, className, delay = 0 }: RevealProps) {
   const prefersReducedMotion = useReducedMotion();

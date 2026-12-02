@@ -33,8 +33,11 @@ export function OurProcess() {
 
           <ol className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {PROCESS_STEPS.map((item, index) => (
-              <Reveal key={item.step} delay={index * 0.06}>
-                <li className="relative flex h-full flex-col justify-between rounded-3xl border border-slate-200 bg-white p-7 shadow-xs transition-all duration-200 hover:border-[#0078FF]/40 hover:shadow-md">
+              <li key={item.step} className="flex">
+                <Reveal
+                  delay={index * 0.06}
+                  className="relative flex h-full w-full flex-col justify-between rounded-3xl border border-slate-200 bg-white p-7 shadow-xs transition-all duration-200 hover:border-[#0078FF]/40 hover:shadow-md"
+                >
                   <div>
                     <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0078FF] font-heading text-base font-extrabold text-white shadow-sm shadow-[#0078FF]/25">
                       {item.step}
@@ -52,8 +55,8 @@ export function OurProcess() {
                       {item.deliverable}
                     </span>
                   </div>
-                </li>
-              </Reveal>
+                </Reveal>
+              </li>
             ))}
           </ol>
         </div>
